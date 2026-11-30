@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Work with me · Aidan Stengel</title>
-  <meta name="description" content="Process automation, system modernization, database design, and websites for small businesses and organizations. Fixed-price projects from Aidan Stengel in Richmond, Virginia.">
+  <meta name="description" content="Process automation, system modernization, database design, and websites for small businesses and organizations, from Aidan Stengel in Richmond, Virginia. Request a free call.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Aidan Stengel">
   <meta property="og:title" content="Work with Aidan Stengel">
@@ -75,6 +75,10 @@
     .req .status { font-size: 15px; margin: 0; }
     .req .status.ok { color: #1D7A46; } .req .status.err { color: #B3261E; }
     .req .done { display: none; } .req.sent form { display: none; } .req.sent .done { display: block; }
+    .req .mail-lines { margin: 18px 0 6px; font-weight: 600; color: var(--ink); }
+    .req .mail-list { margin: 0 0 24px; padding-left: 20px; color: var(--soft); }
+    .req .mail-list li { margin: 4px 0; }
+    .req .mail-addr { font: 500 15px/1.4 var(--mono); color: var(--soft); user-select: all; }
     .req .done p { font: 400 1.25rem/1.5 var(--display); max-width: 40ch; }
     @media (max-width: 760px) { .req { padding: 22px; } .req form, .req .checks { grid-template-columns: 1fr; } }
     @media (max-width: 760px) { .svc, .proof { grid-template-columns: 1fr; } .steps td:first-child { width: auto; } }
@@ -118,7 +122,6 @@
           <li>Invoices, reminders, and follow-ups that send themselves</li>
           <li>Reports that build themselves every week</li>
         </ul>
-        <p class="from">Projects from $750</p>
       </div>
       <div>
         <h3>Modernization</h3>
@@ -128,7 +131,6 @@
           <li>Turn a spreadsheet "system" into a real app</li>
           <li>Migrate your data safely, with nothing lost</li>
         </ul>
-        <p class="from">Projects from $2,500</p>
       </div>
       <div>
         <h3>Database design</h3>
@@ -138,7 +140,6 @@
           <li>Design a structure that grows with you</li>
           <li>Simple screens and reports on top of it</li>
         </ul>
-        <p class="from">Projects from $1,500</p>
       </div>
       <div>
         <h3>Website design</h3>
@@ -148,7 +149,6 @@
           <li>Works great on phones and shows up on Google</li>
           <li>Connected to your forms and tools</li>
         </ul>
-        <p class="from">Sites from $1,200</p>
       </div>
     </div>
   </section>
@@ -185,57 +185,28 @@
 
   <section class="req" id="request" aria-labelledby="req-h">
     <h2 id="req-h">Request a free call</h2>
-    <p>Tell me a little about what's slowing you down. I'll reply within two business days to set up a 30-minute call.</p>
-    <form id="req-form" action="" method="POST" novalidate>
-      <div><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-      <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-      <div><label for="f-org">Business or organization</label><input id="f-org" name="organization" type="text" autocomplete="organization" required></div>
-      <div><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="text" autocomplete="tel"></div>
-      <fieldset class="full">
-        <legend>What do you need help with? <span class="opt">Pick any that apply</span></legend>
-        <div class="checks">
-          <label><input type="checkbox" name="services" value="Process automation"> Process automation</label>
-          <label><input type="checkbox" name="services" value="Modernization"> Modernization</label>
-          <label><input type="checkbox" name="services" value="Database design"> Database design</label>
-          <label><input type="checkbox" name="services" value="Website design"> Website design</label>
-        </div>
-      </fieldset>
-      <div class="full"><label for="f-msg">What's the problem?</label><textarea id="f-msg" name="message" required placeholder="How does it work today, and what would you like it to do instead?"></textarea></div>
-      <div><label for="f-when">When do you need it?</label>
-        <select id="f-when" name="timeline"><option value="">Choose one</option><option>As soon as possible</option><option>In the next 1 to 3 months</option><option>Sometime this year</option><option>Just exploring</option></select></div>
-      <div><label for="f-budget">Budget <span class="opt">(optional)</span></label>
-        <select id="f-budget" name="budget"><option value="">Choose one</option><option>Under $1,000</option><option>$1,000 to $2,500</option><option>$2,500 to $5,000</option><option>Over $5,000</option><option>Not sure yet</option></select></div>
-      <div class="full"><label for="f-src">How did you hear about me? <span class="opt">(optional)</span></label><input id="f-src" name="referral" type="text"></div>
-      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="_subject" value="New project request from aidanstengel.com">
-      <div class="full actions">
-        <button class="btn" type="submit">Send request</button>
-        <p class="status" id="req-status" role="status" aria-live="polite"></p>
-      </div>
-    </form>
-    <div class="done" tabindex="-1">
-      <p>Thanks, your request is in. I'll get back to you within two business days.</p>
+    <p>Tell me a little about what's slowing you down, and I'll reply within two business days to set up a 30-minute call. Every quote is fixed-price and based on what you actually need.</p>
+    <p class="mail-lines">It helps to include:</p>
+    <ul class="mail-list">
+      <li>Your name and business</li>
+      <li>Which service you're interested in</li>
+      <li>How things work today, and what you'd like to change</li>
+      <li>When you'd like it done</li>
+    </ul>
+    <div class="actions">
+      <a class="btn" data-mail href="#request">Email me</a>
+      <span class="mail-addr" data-mail-text>aidanwstengel [at] gmail [dot] com</span>
     </div>
   </section>
   <script>
+  /* The address is assembled here so simple spam bots scraping the page don't see it. */
   (function () {
-    // Paste the Formspree endpoint here once the account exists, e.g. "https://formspree.io/f/abcdwxyz"
-    var ENDPOINT = "";
-    var box = document.getElementById("request"), form = document.getElementById("req-form"), status = document.getElementById("req-status");
-    var btn = form.querySelector("button");
-    function say(msg, cls) { status.textContent = msg; status.className = "status " + (cls || ""); }
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var bad = Array.prototype.filter.call(form.querySelectorAll("[required]"), function (el) { return !el.value.trim(); });
-      var em = form.querySelector("#f-email");
-      if (bad.length) { say("Please fill in your name, email, organization, and the problem.", "err"); bad[0].focus(); return; }
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim())) { say("That email address doesn't look right.", "err"); em.focus(); return; }
-      if (!ENDPOINT) { say("The form isn't connected yet. Please message me on LinkedIn for now.", "err"); return; }
-      btn.disabled = true; say("Sending...");
-      fetch(ENDPOINT, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
-        .then(function (r) { if (!r.ok) throw r; box.classList.add("sent"); box.querySelector(".done").focus(); })
-        .catch(function () { btn.disabled = false; say("Your request didn't send. Please try again, or message me on LinkedIn.", "err"); });
-    });
+    var addr = ['aidanwstengel', 'gmail.com'].join('@');
+    var subject = 'Project request from aidanstengel.com';
+    var body = 'Name:\nBusiness or organization:\nWhat do you need help with (automation, modernization, database, website)?\n\nHow it works today, and what you would like it to do instead:\n\nWhen you would like it done:\n';
+    var href = 'mailto:' + addr + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    document.querySelectorAll('[data-mail]').forEach(function (a) { a.href = href; });
+    document.querySelectorAll('[data-mail-text]').forEach(function (t) { t.textContent = addr; });
   })();
   </script>
 </main>
