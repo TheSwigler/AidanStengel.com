@@ -1,7 +1,7 @@
 {
   "title": "Aidan's Gift List",
   "occasion": "Christmas 2026",
-  "footnote": "Prices checked November 24, 2026. Prices change, so check the store before buying.",
+  "footnote": "Prices checked November 30, 2026. Prices change, so check the store before buying.",
   "categories": [
     {
       "name": "Tools",
@@ -34,7 +34,7 @@
               "brand": "Milwaukee",
               "name": "2888-20 M18 FUEL 4-1/2 in./5 in. Variable Speed Braking Grinder, tool only",
               "store": "Tiger Supplies",
-              "price": "$143.00",
+              "price": "$136.99",
               "link": "https://tigersupplies.com/products/milwaukee-2888-20-m18-fuel%E2%84%A2-4-1-2-5-variable-speed-braking-grinder-paddle-switch-no-lock-tool-only"
             },
             {
@@ -114,9 +114,9 @@
               "sale": {
                 "price": "$34.99",
                 "was": "$54.99",
-                "ends": "2026-11-25",
-                "note": "Inside Track Club price",
-                "source": "https://go.harborfreight.com/sku/70593/"
+                "ends": "2026-11-30",
+                "note": "Coupon, ends today",
+                "source": "https://go.harborfreight.com/sku/70593"
               }
             },
             {
@@ -131,7 +131,7 @@
                 "was": "$269.99",
                 "ends": "2026-12-03",
                 "note": "Inside Track Club price",
-                "source": "https://www.harborfreight.com/brands/daytona.html"
+                "source": "https://go.harborfreight.com/64781"
               }
             }
           ]
@@ -182,14 +182,7 @@
               "price": "$119.99",
               "link": "https://www.harborfreight.com/g2-12-in-drive-26-in-long-locking-flex-ratchet-with-comfort-grip-70437.html",
               "top": 8,
-              "image": "img/1e9b203d4a.jpg",
-              "sale": {
-                "price": "$71.99",
-                "was": "$119.99",
-                "ends": "2026-11-25",
-                "note": "Inside Track Club, 40% off ICON ratchets, in-store",
-                "source": "https://go.harborfreight.com/coupons/2026/11/184910-004/"
-              }
+              "image": "img/1e9b203d4a.jpg"
             },
             {
               "brand": "ICON",
@@ -558,9 +551,9 @@
               "sale": {
                 "price": "$209.99",
                 "was": "$279.99",
-                "ends": "2026-11-25",
-                "note": "Inside Track Club 25% off, in-store only",
-                "source": "https://www.harborfreight.com/tool-storage-organization/tool-storage/30-in-5-drawer-mechanics-cart-slate-gray-70375.html"
+                "ends": "2026-11-30",
+                "note": "25% off carts, in-store only",
+                "source": "https://www.harborfreight.com/30-in-5-drawer-mechanics-cart-slate-gray-70375.html"
               }
             }
           ]
@@ -616,14 +609,14 @@
           "brand": "Turin",
           "name": "DF64 Gen 2.7 Single Dose Grinder, Black, Red Titanium burrs",
           "store": "Espresso Outlet",
-          "price": "$449.00",
+          "price": "$599.00",
           "link": "https://espressooutlet.com/products/turin-df64-gen-2-single-dose-coffee-grinder",
           "image": "img/811087bf34.jpg",
           "sale": {
             "price": "$424.00",
-            "was": "$449.00",
+            "was": "$599.00",
             "note": "Sale price",
-            "source": "https://espressooutlet.com/products/turin-df64-gen-2-single-dose-coffee-grinder?_pos=1&amp=&_psq=turin+DF64+Gen+2&amp=&_ss=e&amp=&_v=1.0&amp=&variant=40367726297163"
+            "source": "https://espressooutlet.com/products/turin-df64-gen-2-single-dose-coffee-grinder"
           }
         },
         {
@@ -756,7 +749,7 @@
           "brand": "DORMAN",
           "name": "88538 Inside Door Handle, Gray w/ Chrome Lever, Front Right",
           "store": "RockAuto",
-          "price": "$19.31",
+          "price": "$19.98",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=88538",
           "image": "img/c41816a64e.jpg"
         },
@@ -764,7 +757,7 @@
           "brand": "DORMAN",
           "name": "88539 Inside Door Handle, Gray w/ Chrome Lever, Front Left",
           "store": "RockAuto",
-          "price": "$19.11",
+          "price": "$20.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=88539",
           "image": "img/cbc40ae266.jpg"
         },
@@ -838,7 +831,7 @@
           "brand": "SKP",
           "name": "SK940102 Door Latch, Front Left",
           "store": "RockAuto",
-          "price": "$35.89",
+          "price": "$35.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=SK940102",
           "image": "img/f92b066272.jpg"
         },
@@ -915,11 +908,11 @@
           "brand": "Addco",
           "name": "1-1/4 in. front anti-sway bar kit (Zip SU-652)",
           "store": "Zip Corvette",
-          "price": "$289.80",
+          "price": "$286.90",
           "link": "https://www.zip-corvette.com/63-82-addco-1-1-4in-front-anti-sway-bar-kit.html",
           "sale": {
-            "price": "$260.82",
-            "was": "$289.80",
+            "price": "$258.21",
+            "was": "$286.90",
             "note": "10% off with code ZIPTBC",
             "source": "https://www.zip-corvette.com/63-82-addco-1-1-4in-front-anti-sway-bar-kit.html"
           }
@@ -1160,5 +1153,5 @@
       ]
     }
   ],
-  "checked": "2026-11-24"
+  "checked": "2026-11-30"
 }
