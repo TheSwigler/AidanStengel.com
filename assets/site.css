@@ -278,3 +278,105 @@ body {
   .cmd-pop, .cmd-pop.closing, .cmd-list li, .cmd-msg.ok, .cmd-msg.err { animation: none !important; }
   .btn:active, .backlink:active, .work-item:active { transform: none !important; }
 }
+
+/* ======================================================================
+   v2: cleaner, rounder, more fluid. Layered over everything above.
+   ====================================================================== */
+:root { --r: 14px; --r-lg: 20px; --spring: cubic-bezier(.2, .8, .2, 1); --swipe: cubic-bezier(.7, 0, .2, 1); }
+
+/* Clean background: no page-wide grid or grain (the grid lives in the hero only) */
+body { background-image: none; }
+body::after { display: none; }
+h1, h2 { letter-spacing: -.02em; }
+h2 { font-weight: 800; }
+
+/* Smooth page-to-page fades (Chrome, Edge, Safari) */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: vt-out 180ms var(--ease-in) both; }
+::view-transition-new(root) { animation: vt-in 320ms var(--spring) both; }
+@keyframes vt-out { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
+.topbar { view-transition-name: topbar; }
+::view-transition-old(topbar), ::view-transition-new(topbar) { animation: none; }
+
+/* Frosted, sticky top bar */
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(243, 245, 248, .82); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(217, 222, 230, .8); transition: box-shadow .3s var(--spring);
+}
+.topbar.scrolled { box-shadow: 0 10px 30px -18px rgba(20, 33, 61, .35); }
+.topbar .in { max-width: 1120px; height: 62px; }
+.topbar .home { display: flex; align-items: center; gap: 10px; font-weight: 800; }
+.topbar .home::before { content: ""; width: 13px; height: 13px; background: var(--select); outline: 2px solid var(--cobalt); flex: none; }
+.topbar nav a {
+  color: var(--ink); font-weight: 500; font-size: 15px; padding-bottom: 3px; text-decoration: none !important;
+  background: linear-gradient(var(--select), var(--select)) left bottom / 0 3px no-repeat;
+  transition: background-size .3s var(--spring);
+}
+.topbar nav a:hover, .topbar nav a[aria-current="page"] { background-size: 100% 3px; }
+
+/* Formula strip under the bar on inner pages */
+.sheetbar { background: rgba(255, 255, 255, .7); height: 40px; }
+.sheetbar.cmd-ready:hover { background: #fff; }
+
+/* Page titles: still a selected cell, softened */
+main, .page-head { max-width: 1120px; padding-left: 28px; padding-right: 28px; }
+.page-head { padding-top: 80px; }
+.page-head h1 { border-radius: 6px; font-weight: 800; animation: head-in .7s var(--spring) both; }
+.page-head p { animation: rise .7s var(--spring) .12s both; }
+@keyframes head-in { from { opacity: 0; transform: translateY(14px) scale(.98); box-shadow: 0 0 0 var(--select); } }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+section { padding-top: 96px; }
+
+/* Buttons */
+.btn { border-radius: 10px !important; box-shadow: none; }
+.btn:hover, .btn:focus-visible { transform: translateY(-2px) !important; box-shadow: 0 10px 0 -4px var(--select) !important; }
+.btn.ghost, .btn-ghost { background: transparent !important; color: var(--ink) !important; box-shadow: inset 0 0 0 1.5px var(--ink) !important; }
+.btn.ghost:hover, .btn-ghost:hover { background: var(--ink) !important; color: #fff !important; }
+.backlink { border-radius: 10px; }
+
+/* Surfaces: rounded, quiet borders, lift on hover where they're links */
+.cs-meta, .versions, .life, .path, .svc, .steps, .spec-card, .diagram-scroll, .dyno, .req, .glance { border-radius: var(--r); overflow: hidden; }
+.chips li { border-radius: 999px; transition: background-color .25s, color .25s, transform .25s var(--spring); }
+.chips li:hover { background: var(--ink); color: #fff; transform: translateY(-2px); }
+figure img, .hero-photo img, .gallery img, .thumb { border-radius: var(--r); }
+.gallery figure { transition: transform .4s var(--spring); }
+.gallery figure:hover { transform: translateY(-4px); }
+.proof a, .work-item { border-radius: var(--r-lg) !important; transition: transform .35s var(--spring), box-shadow .35s var(--spring) !important; }
+.proof a:hover, .proof a:focus-visible, .work-item:hover, .work-item:focus-visible { transform: translateY(-6px) !important; box-shadow: 0 0 0 1px var(--grid), 0 24px 48px -20px rgba(20, 33, 61, .35) !important; }
+.posts li a { border-radius: 10px; transition: background-color .25s, transform .3s var(--spring); padding-left: 10px; padding-right: 10px; margin: 0 -10px; }
+.posts li a:hover { background: #fff; transform: translateX(4px); }
+.faq details { transition: background-color .2s; }
+.faq details:first-of-type { border-radius: var(--r) var(--r) 0 0; }
+.faq details:last-of-type { border-radius: 0 0 var(--r) var(--r); }
+.faq details[open] p { animation: rise .35s var(--spring) both; }
+.req, .cta { border-radius: var(--r-lg) !important; }
+.req input, .req select, .req textarea { border-radius: 10px !important; transition: background-color .2s, box-shadow .2s; }
+.req .checks { border-radius: 10px; overflow: hidden; }
+.req .checks label { transition: background-color .2s; }
+.req.sent .done { animation: rise .5s var(--spring) both; }
+
+/* Scroll reveals: added by /assets/motion.js, so no-JS visitors see everything */
+.rv { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--spring), transform .7s var(--spring); transition-delay: var(--rv-d, 0ms); }
+.rv.in { opacity: 1; transform: none; }
+
+footer { max-width: 1120px; padding-left: 28px; padding-right: 28px; }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  .rv { opacity: 1; transform: none; transition: none; }
+  .page-head h1, .page-head p { animation: none; }
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}
+@media print {
+  .topbar { position: static; backdrop-filter: none; }
+  .rv { opacity: 1 !important; transform: none !important; }
+  .page-head h1, .page-head p { animation: none !important; }
+}
+@media (max-width: 560px) {
+  .topbar .in { height: auto; padding-top: 12px; padding-bottom: 10px; flex-wrap: wrap; row-gap: 8px; }
+  .topbar nav { gap: 16px; flex-wrap: wrap; }
+  .topbar nav a { font-size: 14.5px; }
+}
+.btn { display: inline-block; padding: 14px 22px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; }

@@ -9,6 +9,7 @@
   var CMDS = [
     { f: '=HOME()', d: 'Home page', go: '/' },
     { f: '=ABOUT()', d: 'About me: my story and life outside work', go: '/about/' },
+    { f: '=HIRE()', d: 'Work with me: services, pricing, and a free call', go: '/services/' },
     { f: '=RESUME()', d: 'Resume and portfolio', go: '/resume/' },
     { f: '=PDF()', d: 'Download my resume as a PDF', go: '/resume.pdf' },
     { f: '=CASESTUDY("service desk")', d: 'Building an IT service desk three times', go: '/work/service-desk/' },
