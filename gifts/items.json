@@ -1,7 +1,7 @@
 {
   "title": "Aidan's Gift List",
   "occasion": "Christmas 2026",
-  "footnote": "Prices checked November 30, 2026. Prices change, so check the store before buying.",
+  "footnote": "Prices checked December 7, 2026. Prices change, so check the store before buying.",
   "categories": [
     {
       "name": "Tools",
@@ -34,14 +34,14 @@
               "brand": "Milwaukee",
               "name": "2888-20 M18 FUEL 4-1/2 in./5 in. Variable Speed Braking Grinder, tool only",
               "store": "Tiger Supplies",
-              "price": "$136.99",
+              "price": "$143.00",
               "link": "https://tigersupplies.com/products/milwaukee-2888-20-m18-fuel%E2%84%A2-4-1-2-5-variable-speed-braking-grinder-paddle-switch-no-lock-tool-only"
             },
             {
               "brand": "Milwaukee",
               "name": "2967-20 M18 FUEL 1/2 in. High Torque Impact Wrench, Friction Ring, tool only",
               "store": "Walmart",
-              "price": "$265.00",
+              "price": "$289.99",
               "link": "https://www.walmart.com/ip/Milwaukee-Tool-M18-FUEL-1-2-High-Torque-Impact-Wrench-w-Friction-Ring/5298873222"
             },
             {
@@ -96,7 +96,7 @@
               "brand": "Milwaukee",
               "name": "2584-20 M12 FUEL 6 in. Random Orbital Sander, 3/32 in. orbit, tool only",
               "store": "Summit Racing",
-              "price": "$329.99",
+              "price": "$319.00",
               "link": "https://www.summitracing.com/parts/mwt-258420"
             }
           ]
@@ -110,14 +110,7 @@
               "store": "Harbor Freight · Richmond · Aisle 7",
               "price": "$54.99",
               "link": "https://www.harborfreight.com/3-ton-heavy-duty-ratcheting-jack-stands-slate-gray-70593.html",
-              "image": "img/61c55352ad.jpg",
-              "sale": {
-                "price": "$34.99",
-                "was": "$54.99",
-                "ends": "2026-11-30",
-                "note": "Coupon, ends today",
-                "source": "https://go.harborfreight.com/sku/70593"
-              }
+              "image": "img/61c55352ad.jpg"
             },
             {
               "brand": "DAYTONA",
@@ -125,14 +118,7 @@
               "store": "Harbor Freight · Richmond · Aisle 7",
               "price": "$269.99",
               "link": "https://www.harborfreight.com/3-ton-long-reach-low-profile-professional-floor-jack-with-rapid-pump-black-64781.html",
-              "image": "img/8f3922a2ce.jpg",
-              "sale": {
-                "price": "$179.99",
-                "was": "$269.99",
-                "ends": "2026-12-03",
-                "note": "Inside Track Club price",
-                "source": "https://go.harborfreight.com/64781"
-              }
+              "image": "img/8f3922a2ce.jpg"
             }
           ]
         },
@@ -340,14 +326,7 @@
               "store": "Harbor Freight · Richmond · Aisle 4",
               "price": "$74.99",
               "link": "https://go.harborfreight.com/www64597",
-              "image": "img/d1e4266da8.jpg",
-              "sale": {
-                "price": "$59.99",
-                "was": "$74.99",
-                "ends": "2026-12-03",
-                "note": "Inside Track Club price",
-                "source": "https://go.harborfreight.com/sku/64597/"
-              }
+              "image": "img/d1e4266da8.jpg"
             },
             {
               "brand": "ICON",
@@ -474,7 +453,14 @@
               "store": "Harbor Freight · Richmond · Aisle 5",
               "price": "$14.99",
               "link": "https://www.harborfreight.com/Dual-Head-Air-Chuck-Inflator-with-Dial-Gauge-63544.html",
-              "image": "img/f07e1d0132.jpg"
+              "image": "img/f07e1d0132.jpg",
+              "sale": {
+                "price": "$12.99",
+                "was": "$14.99",
+                "ends": "2026-12-25",
+                "note": "Coupon",
+                "source": "https://go.harborfreight.com/63544"
+              }
             },
             {
               "brand": "PITTSBURGH",
@@ -490,14 +476,7 @@
               "store": "Harbor Freight · Richmond · Aisle 6",
               "price": "$19.99",
               "link": "https://go.harborfreight.com/www70597",
-              "image": "img/e41a00e66f.jpg",
-              "sale": {
-                "price": "$11.99",
-                "was": "$19.99",
-                "ends": "2026-12-03",
-                "note": "Inside Track Club price",
-                "source": "https://go.harborfreight.com/sku/70597/"
-              }
+              "image": "img/e41a00e66f.jpg"
             },
             {
               "brand": "MADDOX",
@@ -547,14 +526,7 @@
               "store": "Harbor Freight · North Richmond · Aisle 7",
               "price": "$279.99",
               "link": "https://www.harborfreight.com/30-in-5-drawer-mechanics-cart-slate-gray-70375.html",
-              "image": "img/f0a2fccf12.jpg",
-              "sale": {
-                "price": "$209.99",
-                "was": "$279.99",
-                "ends": "2026-11-30",
-                "note": "25% off carts, in-store only",
-                "source": "https://www.harborfreight.com/30-in-5-drawer-mechanics-cart-slate-gray-70375.html"
-              }
+              "image": "img/f0a2fccf12.jpg"
             }
           ]
         }
@@ -615,7 +587,7 @@
           "sale": {
             "price": "$424.00",
             "was": "$599.00",
-            "note": "Sale price",
+            "note": "Sale price; currently sold out, preorder available",
             "source": "https://espressooutlet.com/products/turin-df64-gen-2-single-dose-coffee-grinder"
           }
         },
@@ -645,7 +617,7 @@
             "price": "$104.00",
             "was": "$130.00",
             "note": "20% off, Rescue Red color",
-            "source": "https://www.yeti.com/drinkware/mugs/french-press-64oz.html"
+            "source": "https://www.yeti.com/21071503455.html"
           }
         },
         {
@@ -749,7 +721,7 @@
           "brand": "DORMAN",
           "name": "88538 Inside Door Handle, Gray w/ Chrome Lever, Front Right",
           "store": "RockAuto",
-          "price": "$19.98",
+          "price": "$19.39",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=88538",
           "image": "img/c41816a64e.jpg"
         },
@@ -781,7 +753,7 @@
           "brand": "SKP",
           "name": "SK38428 Door Lock Striker",
           "store": "RockAuto",
-          "price": "$8.62",
+          "price": "$8.60",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=SK38428",
           "qty": 2,
           "image": "img/e21314653d.jpg"
@@ -790,7 +762,7 @@
           "brand": "FAIRCHILD",
           "name": "G3009 Door Seal Weatherstrip Kit, 159 in.",
           "store": "RockAuto",
-          "price": "$31.84",
+          "price": "$38.00",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=G3009",
           "qty": 2,
           "image": "img/158f6e8738.jpg"
@@ -807,7 +779,7 @@
           "brand": "PRECISION",
           "name": "DWP111192 Upper Door Weatherstrip, Left & Right",
           "store": "RockAuto",
-          "price": "$27.89",
+          "price": "$27.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=DWP111192",
           "image": "img/9d825a53fd.jpg"
         },
@@ -815,7 +787,7 @@
           "brand": "STANDARD MOTOR PRODUCTS",
           "name": "DL179 Door Lock Cylinder Set with Keys, Chrome",
           "store": "RockAuto",
-          "price": "$37.89",
+          "price": "$38.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=DL179",
           "image": "img/357786c71b.jpg"
         },
@@ -848,7 +820,7 @@
           "brand": "PRECISION",
           "name": "WFK111088 Belt Weatherstrip / Window Scraper Kit, 4-Piece",
           "store": "RockAuto",
-          "price": "$57.99",
+          "price": "$57.89",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=WFK111088",
           "image": "img/951ea9467d.jpg"
         },
@@ -908,12 +880,12 @@
           "brand": "Addco",
           "name": "1-1/4 in. front anti-sway bar kit (Zip SU-652)",
           "store": "Zip Corvette",
-          "price": "$286.90",
+          "price": "$289.80",
           "link": "https://www.zip-corvette.com/63-82-addco-1-1-4in-front-anti-sway-bar-kit.html",
           "sale": {
-            "price": "$258.21",
-            "was": "$286.90",
-            "note": "10% off with code ZIPTBC",
+            "price": "$260.82",
+            "was": "$289.80",
+            "note": "10% off qualifying orders with code HEADSTART10",
             "source": "https://www.zip-corvette.com/63-82-addco-1-1-4in-front-anti-sway-bar-kit.html"
           }
         },
@@ -927,7 +899,7 @@
           "sale": {
             "price": "$150.58",
             "was": "$167.30",
-            "note": "10% off with code ZIPTBC",
+            "note": "10% off qualifying orders with code HEADSTART10",
             "source": "https://www.zip-corvette.com/63-82-upper-control-arm-shaft-kit-offset-design.html"
           }
         },
@@ -935,7 +907,7 @@
           "brand": "Moog",
           "name": "Upper ball joint, K6034",
           "store": "RockAuto",
-          "price": "$49.58",
+          "price": "$47.78",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=K6034",
           "qty": 2
         },
@@ -943,7 +915,7 @@
           "brand": "Moog",
           "name": "Lower ball joint, K6035",
           "store": "RockAuto",
-          "price": "$49.58",
+          "price": "$45.98",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=K6035",
           "qty": 2
         },
@@ -1153,5 +1125,5 @@
       ]
     }
   ],
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
 }
