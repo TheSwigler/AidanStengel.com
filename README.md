@@ -7,6 +7,7 @@ Static site on GitHub Pages. No build step: edit a file, commit, and it's live i
 | aidanstengel.com | `index.html` |
 | aidanstengel.com/resume | `resume/index.html` |
 | aidanstengel.com/gifts | `gifts/index.html` (list lives in `gifts/items.json`) |
+| aidanstengel.com/kitchen | `kitchen/` — recipe book + grocery list app. Setup: [`kitchen-api/README.md`](kitchen-api/README.md) |
 
 Shared styles are in `assets/site.css`.
 

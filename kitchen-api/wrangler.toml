@@ -1,0 +1,13 @@
+name = "kitchen-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Fill these in from Supabase: Project Settings > API
+SUPABASE_URL = "https://YOUR-PROJECT.supabase.co"
+SUPABASE_ANON_KEY = "YOUR-ANON-PUBLIC-KEY"
+ALLOWED_ORIGINS = "https://aidanstengel.com,https://www.aidanstengel.com"
+
+# The Claude API key is a secret, not a var:
+#   npx wrangler secret put ANTHROPIC_API_KEY
