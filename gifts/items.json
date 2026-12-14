@@ -1,7 +1,7 @@
 {
   "title": "Aidan's Gift List",
   "occasion": "Christmas 2026",
-  "footnote": "Prices checked December 7, 2026. Prices change, so check the store before buying.",
+  "footnote": "Prices checked December 14, 2026. Prices change, so check the store before buying.",
   "categories": [
     {
       "name": "Tools",
@@ -69,21 +69,21 @@
               "brand": "Milwaukee",
               "name": "2520-20 M12 FUEL HACKZALL Reciprocating Saw, tool only",
               "store": "Walmart (3rd-party seller)",
-              "price": "$146.00",
-              "link": "https://www.walmart.com/ip/Milwaukee-2520-20-M12-FUEL-HACKZALL-Reciprocating-Saw-Tool-Only/153246558"
+              "price": "$174.11",
+              "link": "https://www.walmart.com/ip/Milwaukee-2520-20-M12-FUEL-HACKZALL-Reciprocating-Saw-Tool-Only/153246558",
+              "sale": {
+                "price": "$139.00",
+                "was": "$174.11",
+                "note": "3rd-party seller price",
+                "source": "https://www.walmart.com/ip/Milwaukee-2520-20-M12-FUEL-HACKZALL-Reciprocating-Saw-Tool-Only/153246558"
+              }
             },
             {
               "brand": "Milwaukee",
               "name": "2836-20 M18 FUEL Oscillating Multi-Tool, tool only",
               "store": "Ace Hardware",
               "price": "$249.00",
-              "link": "https://www.acehardware.com/departments/tools/power-tools/oscillating-tools/2009028",
-              "sale": {
-                "price": "$234.00",
-                "was": "$249.00",
-                "note": "Sale; $199 for Ace Rewards members",
-                "source": "https://www.acehardware.com/departments/tools/power-tools/oscillating-tools/2009028"
-              }
+              "link": "https://www.acehardware.com/departments/tools/power-tools/oscillating-tools/2009028"
             },
             {
               "brand": "Milwaukee",
@@ -431,7 +431,14 @@
               "price": "$16.99",
               "link": "https://go.harborfreight.com/www66337",
               "top": 1,
-              "image": "img/249995a082.jpg"
+              "image": "img/249995a082.jpg",
+              "sale": {
+                "price": "$12.99",
+                "was": "$16.99",
+                "ends": "2026-12-27",
+                "note": "Coupon",
+                "source": "https://go.harborfreight.com/66337"
+              }
             },
             {
               "brand": "PITTSBURGH",
@@ -587,7 +594,7 @@
           "sale": {
             "price": "$424.00",
             "was": "$599.00",
-            "note": "Sale price; currently sold out, preorder available",
+            "note": "Sale price, Black/Red Titanium burrs",
             "source": "https://espressooutlet.com/products/turin-df64-gen-2-single-dose-coffee-grinder"
           }
         },
@@ -616,7 +623,7 @@
           "sale": {
             "price": "$104.00",
             "was": "$130.00",
-            "note": "20% off, Rescue Red color",
+            "note": "20% off, Key Lime color, for YETI account holders",
             "source": "https://www.yeti.com/21071503455.html"
           }
         },
@@ -713,7 +720,7 @@
           "brand": "DORMAN",
           "name": "77097 Outside Door Handle, Front Right, Textured Black",
           "store": "RockAuto",
-          "price": "$20.99",
+          "price": "$21.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=77097",
           "image": "img/23dfc7f1ca.jpg"
         },
@@ -721,7 +728,7 @@
           "brand": "DORMAN",
           "name": "88538 Inside Door Handle, Gray w/ Chrome Lever, Front Right",
           "store": "RockAuto",
-          "price": "$19.39",
+          "price": "$19.42",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=88538",
           "image": "img/c41816a64e.jpg"
         },
@@ -745,7 +752,7 @@
           "brand": "DORMAN",
           "name": "955187 Outside Mirror, Left, Manual J-Arm, Black/Chrome",
           "store": "RockAuto",
-          "price": "$46.79",
+          "price": "$43.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=955187",
           "image": "img/adb9ecad6f.jpg"
         },
@@ -753,7 +760,7 @@
           "brand": "SKP",
           "name": "SK38428 Door Lock Striker",
           "store": "RockAuto",
-          "price": "$8.60",
+          "price": "$8.40",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=SK38428",
           "qty": 2,
           "image": "img/e21314653d.jpg"
@@ -795,7 +802,7 @@
           "brand": "SKP",
           "name": "SK940103 Door Latch, Front Right",
           "store": "RockAuto",
-          "price": "$35.99",
+          "price": "$36.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=SK940103",
           "image": "img/24a12bc837.jpg"
         },
@@ -803,7 +810,7 @@
           "brand": "SKP",
           "name": "SK940102 Door Latch, Front Left",
           "store": "RockAuto",
-          "price": "$35.79",
+          "price": "$35.89",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=SK940102",
           "image": "img/f92b066272.jpg"
         },
@@ -811,7 +818,7 @@
           "brand": "DORMAN",
           "name": "703239 Door Lock Rod Clip Assortment",
           "store": "RockAuto",
-          "price": "$4.26",
+          "price": "$4.14",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=703239",
           "qty": 2,
           "image": "img/249f385bf1.jpg"
@@ -820,7 +827,7 @@
           "brand": "PRECISION",
           "name": "WFK111088 Belt Weatherstrip / Window Scraper Kit, 4-Piece",
           "store": "RockAuto",
-          "price": "$57.89",
+          "price": "$57.99",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=WFK111088",
           "image": "img/951ea9467d.jpg"
         },
@@ -836,7 +843,7 @@
           "brand": "WAI GLOBAL",
           "name": "361240 Inside Door Handle Trim, Front Right, Gray",
           "store": "RockAuto",
-          "price": "$11.21",
+          "price": "$11.19",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=361240",
           "image": "img/ac78a1990f.jpg"
         },
@@ -907,7 +914,7 @@
           "brand": "Moog",
           "name": "Upper ball joint, K6034",
           "store": "RockAuto",
-          "price": "$47.78",
+          "price": "$47.58",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=K6034",
           "qty": 2
         },
@@ -915,7 +922,7 @@
           "brand": "Moog",
           "name": "Lower ball joint, K6035",
           "store": "RockAuto",
-          "price": "$45.98",
+          "price": "$49.58",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=K6035",
           "qty": 2
         },
@@ -923,7 +930,7 @@
           "brand": "Moog",
           "name": "Tie rod end, left-hand thread, ES323L",
           "store": "RockAuto",
-          "price": "$30.24",
+          "price": "$29.40",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=ES323L",
           "qty": 2
         },
@@ -931,7 +938,7 @@
           "brand": "Moog",
           "name": "Tie rod end, right-hand thread, ES323R",
           "store": "RockAuto",
-          "price": "$30.28",
+          "price": "$29.44",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=ES323R",
           "qty": 2
         },
@@ -939,7 +946,7 @@
           "brand": "Mevotech",
           "name": "Tie rod adjusting sleeve, MS50739",
           "store": "RockAuto",
-          "price": "$35.30",
+          "price": "$49.58",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=MS50739",
           "qty": 2
         },
@@ -947,7 +954,7 @@
           "brand": "Mevotech",
           "name": "Idler arm, greaseable, MS50924",
           "store": "RockAuto",
-          "price": "$37.99",
+          "price": "$38.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=MS50924"
         },
         {
@@ -962,7 +969,7 @@
           "brand": "Metro",
           "name": "Lower control arm bumper, XB100",
           "store": "RockAuto",
-          "price": "$29.86",
+          "price": "$29.84",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=XB100",
           "qty": 2
         },
@@ -970,7 +977,7 @@
           "brand": "Moog",
           "name": "Front coil springs, HD, w/o A/C (pair), 5758",
           "store": "RockAuto",
-          "price": "$88.79",
+          "price": "$95.79",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=5758"
         },
         {
@@ -985,7 +992,7 @@
           "brand": "Timken",
           "name": "Front outer wheel bearing + race, SET3",
           "store": "RockAuto",
-          "price": "$19.54",
+          "price": "$19.48",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=SET3",
           "qty": 2
         },
@@ -993,7 +1000,7 @@
           "brand": "Timken",
           "name": "Front inner wheel bearing + race, SET5",
           "store": "RockAuto",
-          "price": "$20.60",
+          "price": "$20.62",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=SET5",
           "qty": 2
         },
@@ -1001,7 +1008,7 @@
           "brand": "Timken",
           "name": "Front inner grease seal, 9406S",
           "store": "RockAuto",
-          "price": "$18.48",
+          "price": "$18.54",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=9406S",
           "qty": 2
         },
@@ -1088,7 +1095,7 @@
           "brand": "Dorman",
           "name": "Front brake hose, H66724",
           "store": "RockAuto",
-          "price": "$10.36",
+          "price": "$10.86",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=H66724",
           "qty": 2
         },
@@ -1096,7 +1103,7 @@
           "brand": "Dorman",
           "name": "Rear brake hose, H86433",
           "store": "RockAuto",
-          "price": "$11.30",
+          "price": "$11.24",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=H86433",
           "qty": 2
         },
@@ -1104,7 +1111,7 @@
           "brand": "Dorman",
           "name": "Brake hose lock clips, 4-pack, HW1457",
           "store": "RockAuto",
-          "price": "$8.88",
+          "price": "$8.56",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=HW1457"
         },
         {
@@ -1118,12 +1125,12 @@
           "brand": "Dorman",
           "name": "Rear parking brake cable, C92414",
           "store": "RockAuto",
-          "price": "$32.72",
+          "price": "$32.70",
           "link": "https://www.rockauto.com/en/partsearch/?partnum=C92414",
           "qty": 2
         }
       ]
     }
   ],
-  "checked": "2026-12-07"
+  "checked": "2026-12-14"
 }
